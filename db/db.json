@@ -1,0 +1,382 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Andra Wijaya",
+      "email": "admin@autolux.id",
+      "password": "admin123",
+      "role": "admin",
+      "avatar": "https://i.pravatar.cc/150?img=12",
+      "createdAt": "2025-01-10T08:00:00.000Z"
+    },
+    {
+      "id": "u2",
+      "name": "Sari Indah",
+      "email": "staff@autolux.id",
+      "password": "staff123",
+      "role": "staff",
+      "avatar": "https://i.pravatar.cc/150?img=45",
+      "createdAt": "2025-02-15T08:00:00.000Z"
+    }
+  ],
+  "brands": [
+    { "id": "b1", "name": "Toyota", "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Toyota_logo.png" },
+    { "id": "b2", "name": "Honda", "logo": "https://upload.wikimedia.org/wikipedia/commons/3/38/Honda.svg" },
+    { "id": "b3", "name": "Mitsubishi", "logo": "https://upload.wikimedia.org/wikipedia/commons/0/02/Mitsubishi_logo.svg" },
+    { "id": "b4", "name": "BMW", "logo": "https://upload.wikimedia.org/wikipedia/commons/4/44/BMW.svg" },
+    { "id": "b5", "name": "Mercedes-Benz", "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Mercedes-Logo.svg" },
+    { "id": "b6", "name": "Hyundai", "logo": "https://upload.wikimedia.org/wikipedia/commons/4/44/Hyundai_Motor_Company_logo.svg" }
+  ],
+  "cars": [
+    {
+      "id": "c1",
+      "name": "Alphard 2.5 G",
+      "brandId": "b1",
+      "year": 2024,
+      "price": 1150000000,
+      "description": "MPV mewah dengan kabin captain seat, cocok untuk keluarga eksekutif yang mengutamakan kenyamanan maksimal.",
+      "transmission": "Automatic",
+      "fuel": "Bensin",
+      "color": "Hitam Mika",
+      "stockStatus": "Tersedia",
+      "stockQty": 4,
+      "mainImage": "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=900&q=80",
+        "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=900&q=80",
+        "https://images.unsplash.com/photo-1542362567-b07e54358753?w=900&q=80"
+      ],
+      "sold": 18,
+      "createdAt": "2025-03-01T03:00:00.000Z"
+    },
+    {
+      "id": "c2",
+      "name": "CR-V Turbo",
+      "brandId": "b2",
+      "year": 2023,
+      "price": 689000000,
+      "description": "SUV tangguh dengan mesin turbo responsif dan fitur keselamatan Honda Sensing lengkap.",
+      "transmission": "CVT",
+      "fuel": "Bensin",
+      "color": "Putih Mutiara",
+      "stockStatus": "Tersedia",
+      "stockQty": 6,
+      "mainImage": "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=900&q=80",
+        "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=900&q=80"
+      ],
+      "sold": 24,
+      "createdAt": "2025-02-18T03:00:00.000Z"
+    },
+    {
+      "id": "c3",
+      "name": "Pajero Sport Dakar",
+      "brandId": "b3",
+      "year": 2024,
+      "price": 595000000,
+      "description": "SUV diesel bertenaga dengan kemampuan off-road andal dan kabin premium berteknologi tinggi.",
+      "transmission": "Automatic",
+      "fuel": "Diesel",
+      "color": "Quartz Brown",
+      "stockStatus": "Terbatas",
+      "stockQty": 2,
+      "mainImage": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=900&q=80",
+        "https://images.unsplash.com/photo-1571607388263-1044f9ea01dd?w=900&q=80"
+      ],
+      "sold": 12,
+      "createdAt": "2025-04-05T03:00:00.000Z"
+    },
+    {
+      "id": "c4",
+      "name": "BMW 520i M Sport",
+      "brandId": "b4",
+      "year": 2024,
+      "price": 1450000000,
+      "description": "Sedan eksekutif dengan karakter berkendara sporty dan interior berkelas dunia.",
+      "transmission": "Automatic",
+      "fuel": "Bensin",
+      "color": "Mineral White",
+      "stockStatus": "Tersedia",
+      "stockQty": 3,
+      "mainImage": "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=900&q=80",
+        "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?w=900&q=80"
+      ],
+      "sold": 9,
+      "createdAt": "2025-01-22T03:00:00.000Z"
+    },
+    {
+      "id": "c5",
+      "name": "Mercedes-Benz C300 AMG",
+      "brandId": "b5",
+      "year": 2024,
+      "price": 1320000000,
+      "description": "Sedan premium berbalut paket AMG Line, memadukan kemewahan dan performa dinamis.",
+      "transmission": "Automatic",
+      "fuel": "Bensin",
+      "color": "Obsidian Black",
+      "stockStatus": "Tersedia",
+      "stockQty": 5,
+      "mainImage": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=900&q=80",
+        "https://images.unsplash.com/photo-1617469767053-8f35aaa39d6f?w=900&q=80"
+      ],
+      "sold": 15,
+      "createdAt": "2025-03-28T03:00:00.000Z"
+    },
+    {
+      "id": "c6",
+      "name": "Hyundai Ioniq 5",
+      "brandId": "b6",
+      "year": 2024,
+      "price": 759000000,
+      "description": "Crossover listrik futuristik dengan jarak tempuh panjang dan pengisian daya super cepat.",
+      "transmission": "Automatic",
+      "fuel": "Listrik",
+      "color": "Atlas White",
+      "stockStatus": "Tersedia",
+      "stockQty": 7,
+      "mainImage": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=900&q=80",
+        "https://images.unsplash.com/photo-1620891549027-942fdc95d3f5?w=900&q=80"
+      ],
+      "sold": 21,
+      "createdAt": "2025-05-02T03:00:00.000Z"
+    },
+    {
+      "id": "c7",
+      "name": "Toyota Innova Zenix Hybrid",
+      "brandId": "b1",
+      "year": 2024,
+      "price": 459000000,
+      "description": "MPV hybrid hemat bahan bakar dengan kenyamanan dan keandalan khas Toyota.",
+      "transmission": "CVT",
+      "fuel": "Hybrid",
+      "color": "Silver Metallic",
+      "stockStatus": "Tersedia",
+      "stockQty": 10,
+      "mainImage": "https://images.unsplash.com/photo-1622398925373-3f91b1e275f5?w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1622398925373-3f91b1e275f5?w=900&q=80"
+      ],
+      "sold": 32,
+      "createdAt": "2025-02-10T03:00:00.000Z"
+    },
+    {
+      "id": "c8",
+      "name": "Honda HR-V RS",
+      "brandId": "b2",
+      "year": 2023,
+      "price": 399000000,
+      "description": "Compact SUV stylish dengan kabin lapang dan fitur konektivitas modern.",
+      "transmission": "CVT",
+      "fuel": "Bensin",
+      "color": "Ignite Red",
+      "stockStatus": "Habis",
+      "stockQty": 0,
+      "mainImage": "https://images.unsplash.com/photo-1633509817627-5a29634a8a30?w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1633509817627-5a29634a8a30?w=900&q=80"
+      ],
+      "sold": 27,
+      "createdAt": "2025-01-15T03:00:00.000Z"
+    }
+  ],
+  "promos": [
+    {
+      "id": "p1",
+      "title": "Promo Akhir Tahun: DP Mulai 10%",
+      "description": "Dapatkan penawaran DP ringan mulai 10% untuk semua tipe mobil baru, berlaku untuk pembelian kredit melalui rekanan leasing resmi AutoLux.",
+      "banner": "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=1200&q=80",
+      "startDate": "2026-06-01",
+      "endDate": "2026-07-31",
+      "active": true
+    },
+    {
+      "id": "p2",
+      "title": "Trade-In Bonus Tambahan",
+      "description": "Tukar tambah mobil lama Anda dan dapatkan bonus penilaian khusus hingga Rp 25 juta untuk pembelian unit baru bulan ini.",
+      "banner": "https://images.unsplash.com/photo-1583267746897-2cf415887172?w=1200&q=80",
+      "startDate": "2026-06-10",
+      "endDate": "2026-06-30",
+      "active": true
+    },
+    {
+      "id": "p3",
+      "title": "Gratis Layanan Servis 3 Tahun",
+      "description": "Setiap pembelian unit tertentu berhak mendapatkan paket servis berkala gratis selama 3 tahun di seluruh bengkel resmi rekanan.",
+      "banner": "https://images.unsplash.com/photo-1486496146582-9ffcd0b2b2a7?w=1200&q=80",
+      "startDate": "2026-05-15",
+      "endDate": "2026-06-25",
+      "active": true
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "t1",
+      "customerName": "Budi Santoso",
+      "photo": "https://i.pravatar.cc/150?img=33",
+      "rating": 5,
+      "comment": "Pelayanan sangat profesional, proses dari konsultasi hingga unit diterima berjalan cepat dan transparan.",
+      "createdAt": "2026-04-12T03:00:00.000Z"
+    },
+    {
+      "id": "t2",
+      "customerName": "Citra Lestari",
+      "photo": "https://i.pravatar.cc/150?img=47",
+      "rating": 5,
+      "comment": "Tim sales sangat membantu memilih mobil yang sesuai kebutuhan keluarga. Sangat puas dengan unit yang saya beli.",
+      "createdAt": "2026-05-02T03:00:00.000Z"
+    },
+    {
+      "id": "t3",
+      "customerName": "Rendra Pratama",
+      "photo": "https://i.pravatar.cc/150?img=14",
+      "rating": 4,
+      "comment": "Proses test drive mudah dijadwalkan lewat website, unit yang ditawarkan juga sesuai deskripsi.",
+      "createdAt": "2026-05-20T03:00:00.000Z"
+    },
+    {
+      "id": "t4",
+      "customerName": "Maya Anggraini",
+      "photo": "https://i.pravatar.cc/150?img=26",
+      "rating": 5,
+      "comment": "Showroom yang nyaman, mobil terawat, dan harga sangat kompetitif dibanding showroom lain yang saya kunjungi.",
+      "createdAt": "2026-06-01T03:00:00.000Z"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bk1",
+      "customerName": "Doni Saputra",
+      "phone": "081234567890",
+      "carId": "c1",
+      "testDriveDate": "2026-06-22",
+      "status": "Pending",
+      "createdAt": "2026-06-15T03:00:00.000Z",
+      "notes": "Ingin test drive sore hari"
+    },
+    {
+      "id": "bk2",
+      "customerName": "Fina Hartono",
+      "phone": "082198765432",
+      "carId": "c2",
+      "testDriveDate": "2026-06-20",
+      "status": "Disetujui",
+      "createdAt": "2026-06-14T03:00:00.000Z",
+      "notes": ""
+    },
+    {
+      "id": "bk3",
+      "customerName": "Galih Permana",
+      "phone": "085711223344",
+      "carId": "c6",
+      "testDriveDate": "2026-06-18",
+      "status": "Selesai",
+      "createdAt": "2026-06-10T03:00:00.000Z",
+      "notes": "Sudah melakukan test drive, tertarik membeli"
+    },
+    {
+      "id": "bk4",
+      "customerName": "Lina Wati",
+      "phone": "087866554433",
+      "carId": "c4",
+      "testDriveDate": "2026-06-25",
+      "status": "Pending",
+      "createdAt": "2026-06-16T03:00:00.000Z",
+      "notes": ""
+    },
+    {
+      "id": "bk5",
+      "customerName": "Hendra Gunawan",
+      "phone": "081345678901",
+      "carId": "c5",
+      "testDriveDate": "2026-06-12",
+      "status": "Ditolak",
+      "createdAt": "2026-06-05T03:00:00.000Z",
+      "notes": "Unit tidak tersedia pada tanggal yang diminta"
+    }
+  ],
+  "settings": [
+    {
+      "id": "s1",
+      "showroomName": "AutoLux Showroom",
+      "logo": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=200&q=80",
+      "address": "Jl. Jenderal Sudirman No. 88, Jakarta Selatan, DKI Jakarta 12190",
+      "phone": "(021) 555-0188",
+      "email": "info@autolux.id",
+      "whatsapp": "6281200001234",
+      "socialMedia": {
+        "facebook": "https://facebook.com/autoluxshowroom",
+        "instagram": "https://instagram.com/autoluxshowroom",
+        "twitter": "https://twitter.com/autoluxshowroom",
+        "youtube": "https://youtube.com/@autoluxshowroom"
+      },
+      "heroBanner": "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=1600&q=80",
+      "heroTitle": "Temukan Mobil Impian Anda",
+      "aboutUs": "AutoLux Showroom telah melayani pelanggan di seluruh Indonesia sejak 2015. Kami menghadirkan koleksi mobil premium dari berbagai brand terpercaya dengan layanan purna jual terbaik, proses pembelian yang transparan, dan tim sales profesional yang siap membantu menemukan kendaraan paling sesuai dengan kebutuhan Anda.",
+      "operationalHours": "Senin - Sabtu: 08.00 - 20.00 WIB, Minggu: 09.00 - 17.00 WIB",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.8!2d106.8229!3d-6.2088!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwMTInMzEuNyJTIDEwNsKwNDknMjQuNCJF!5e0!3m2!1sen!2sid!4v1234567890",
+      "latitude": -6.2088,
+      "longitude": 106.8229
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "al1",
+      "userId": "u1",
+      "userName": "Andra Wijaya",
+      "action": "Menambahkan mobil baru",
+      "target": "Hyundai Ioniq 5",
+      "timestamp": "2026-06-16T08:30:00.000Z"
+    },
+    {
+      "id": "al2",
+      "userId": "u1",
+      "userName": "Andra Wijaya",
+      "action": "Mengubah status booking",
+      "target": "Booking #bk2 → Disetujui",
+      "timestamp": "2026-06-16T09:10:00.000Z"
+    },
+    {
+      "id": "al3",
+      "userId": "u2",
+      "userName": "Sari Indah",
+      "action": "Menambahkan testimoni",
+      "target": "Maya Anggraini",
+      "timestamp": "2026-06-15T14:00:00.000Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n1",
+      "title": "Booking baru diterima",
+      "message": "Doni Saputra mengajukan test drive untuk Alphard 2.5 G.",
+      "read": false,
+      "type": "info",
+      "createdAt": "2026-06-15T03:00:00.000Z"
+    },
+    {
+      "id": "n2",
+      "title": "Stok terbatas",
+      "message": "Stok Pajero Sport Dakar tersisa 2 unit.",
+      "read": false,
+      "type": "warning",
+      "createdAt": "2026-06-14T03:00:00.000Z"
+    },
+    {
+      "id": "n3",
+      "title": "Promo akan berakhir",
+      "message": "Promo Trade-In Bonus Tambahan berakhir 30 Juni 2026.",
+      "read": true,
+      "type": "warning",
+      "createdAt": "2026-06-10T03:00:00.000Z"
+    }
+  ]
+}

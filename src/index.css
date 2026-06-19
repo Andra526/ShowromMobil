@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --carbon-950: #0B0E11;
+  --carbon-900: #101317;
+  --carbon-800: #161A1F;
+  --steel-100: #F5F3EF;
+  --amber-400: #FF8A3D;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #3A434F transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--steel-100);
+  color: #161A1F;
+}
+
+.dark body {
+  background-color: var(--carbon-950);
+  color: var(--steel-100);
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Signature: dashboard-readout numerals (price/stat displays) */
+.readout {
+  font-family: 'JetBrains Mono', monospace;
+  font-feature-settings: 'tnum';
+  letter-spacing: -0.02em;
+  position: relative;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.35rem;
+}
+
+.readout::before {
+  content: '';
+  display: inline-block;
+  width: 3px;
+  height: 0.7em;
+  background: var(--amber-400);
+  border-radius: 1px;
+  align-self: center;
+}
+
+/* Visible keyboard focus ring across the app */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid #FF8A3D;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Diagonal accent cut utility — used sparingly on hero/section dividers */
+.cut-edge {
+  clip-path: polygon(0 0, 100% 0, 100% 92%, 0 100%);
+}
+
+/* Custom scrollbar for tables/sidebars */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #3A434F;
+  border-radius: 3px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Loading skeleton shimmer */
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background: #1F242B;
+}
+.skeleton::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.06), transparent);
+  animation: shimmer 1.6s infinite;
+}
+@keyframes shimmer {
+  100% { transform: translateX(100%); }
+}
